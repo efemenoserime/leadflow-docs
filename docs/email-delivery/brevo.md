@@ -4,7 +4,7 @@ Brevo is the recommended default for small service-business sites. Its free plan
 
 ## 1. Create or open the account
 
-Sign up or log in at <https://www.brevo.com/>. If the business already uses Brevo for marketing, the transactional messages may share the account's daily sending allowance. Check current usage before relying on the free tier.
+Sign up or log in at https://www.brevo.com/. If the business already uses Brevo for marketing, the transactional messages may share the account's daily sending allowance. Check current usage before relying on the free tier.
 
 ## 2. Verify the sender or domain
 

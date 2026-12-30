@@ -10,7 +10,7 @@ Zoho CPaaS is Zoho's transactional email service. It was formerly called **Zepto
 
 ## 1. Create or open the account
 
-Sign up or log in at <https://www.zoho.com/cpaas/>.
+Sign up or log in at https://www.zoho.com/cpaas/.
 
 The first email credit is currently free (10,000 emails). Paid email credits are sold in 10,000-email units and expire after six months. Verify current pricing before relying on it.
 
